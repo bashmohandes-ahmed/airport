@@ -1,0 +1,19 @@
+MANSOURA AIRPORT - SUPABASE CONNECTION
+
+The project is preconfigured with:
+Project URL: https://gnxcwwsfzscrgegpjcxw.supabase.co
+Key type: Supabase Publishable Key (sb_publishable_...)
+
+No code edits are required for the frontend connection.
+
+NEXT STEPS THAT MUST BE DONE IN YOUR SUPABASE DASHBOARD:
+1. Open SQL Editor.
+2. Run the full contents of supabase/schema.sql.
+3. Open Authentication > Users and create your administrator account.
+4. Disable public sign-ups if only trusted staff should access the system.
+
+SECURITY:
+- Do not add the sb_secret_... key to this project.
+- The secret key shared earlier must be rotated/revoked in Supabase.
+- This starter schema currently lets any authenticated user manage all records.
+  Keep account creation restricted to trusted administrators/staff.
