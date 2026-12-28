@@ -1,31 +1,34 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mansoura International Airport — Flights, Parking & Travel</title>
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2746%27 fill=%27%231d1510%27 stroke=%27%23e8a33d%27 stroke-width=%276%27/%3E%3Ctext x=%2750%27 y=%2768%27 font-size=%2752%27 text-anchor=%27middle%27 fill=%27%23e8a33d%27%3E%E2%9C%88%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Live-style flight information, booking, check-in, parking, transport, shopping, dining and terminal guide.">
 <style>
-:root{--navy:#052b45;--navy2:#073b5e;--sky:#0e7cc4;--cyan:#19b5d6;--gold:#f2b705;--ink:#14212b;--mut:#5c6b76;--bg:#eef3f6;--line:#d7e1e8;--green:#087f4f;--amber:#b96a00;--red:#c62828}
+:root{--bg:#171310;--surface:#241c16;--surface2:#2e231a;--deep:#120d0a;--header:#1d1510;--ink:#f3e9dc;--heading:#f7ead2;--mut:#c9b8a3;--line:#4a3828;--accent:#e8a33d;--accent2:#c96f2e;--green:#7ee2ae;--amber:#ffd166;--red:#ff9d8a}
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg)}a{color:inherit;text-decoration:none}button,input,select{font:inherit}
-.top{background:#032033;color:#dbeaf3;font-size:13px}.top .wrap{display:flex;justify-content:space-between;padding:8px 20px}.wrap{max-width:1220px;margin:auto;padding:0 20px}
-header{background:var(--navy);color:#fff}.head{display:flex;align-items:center;gap:28px;padding:18px 20px}.logo{display:flex;gap:12px;align-items:center}.mark{width:48px;height:48px;border:3px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:24px;color:var(--gold)}.logo b{font-size:22px;letter-spacing:.2px}.logo small{display:block;color:#bcd6e6;letter-spacing:2px}
-nav{margin-left:auto;display:flex;gap:22px;font-weight:700}nav a{padding:10px 0;border-bottom:3px solid transparent}nav a:hover{border-color:var(--gold)}
-.hero{background:linear-gradient(90deg,rgba(3,32,51,.92),rgba(3,32,51,.55)),url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1800&q=80') center/cover;color:#fff}
-.hero .wrap{padding:64px 20px 0}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px}.hero h1{font-size:54px;line-height:1.02;margin:12px 0;max-width:720px}.hero p{font-size:19px;color:#e2eef5;max-width:650px}
-.status{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}.pill{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:10px 14px;border-radius:999px}.pill b{color:#7ee2ae}
-.panel{background:#fff;color:var(--ink);border-radius:14px 14px 0 0;box-shadow:0 18px 45px rgba(0,0,0,.25);padding:0;overflow:hidden}
-.tabs{display:flex;background:#e8f0f5}.tabs button{flex:1;border:0;background:transparent;padding:17px;font-weight:800;color:var(--navy);cursor:pointer}.tabs button.active{background:#fff;box-shadow:inset 0 4px var(--gold)}
-.form{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding:22px}.field label{display:block;font-size:12px;font-weight:800;color:var(--mut);text-transform:uppercase;margin-bottom:6px}.field input,.field select{width:100%;padding:13px;border:1px solid #b9c9d4;border-radius:8px;background:#fff}.cta{background:var(--gold);border:0;border-radius:8px;font-weight:900;padding:14px;cursor:pointer;align-self:end}.cta:hover{background:#ffc91f}.msg{grid-column:1/-1;color:var(--green);font-weight:700}
-main{padding:42px 0}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}.card .ico{font-size:30px}.card h3{margin:10px 0 6px;color:var(--navy)}.card p{color:var(--mut);line-height:1.5}.card a{color:var(--sky);font-weight:800}
-section{margin:46px 0}.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px}.sec-head h2{font-size:34px;color:var(--navy);margin:0}.sec-head p{color:var(--mut)}
-.board{background:#071b29;color:#eaf6fc;border-radius:16px;overflow:hidden}.board-tools{display:flex;gap:10px;padding:16px;background:#0a2a40}.board-tools button{border:1px solid #35627f;background:transparent;color:#fff;padding:10px 16px;border-radius:999px;font-weight:800;cursor:pointer}.board-tools button.active{background:var(--gold);color:#111;border-color:var(--gold)}.board-tools input{margin-left:auto;padding:10px 14px;border-radius:999px;border:0;min-width:240px}
-table{width:100%;border-collapse:collapse}th,td{padding:15px 18px;text-align:left;border-top:1px solid #17384e}th{color:#9fc6dc;font-size:12px;letter-spacing:1px}.flight{font-weight:900;color:#fff}.badge{padding:5px 9px;border-radius:999px;font-size:12px;font-weight:900}.ontime{background:#d9f5e5;color:var(--green)}.boarding{background:#fff0c2;color:var(--amber)}.delayed{background:#ffe0e0;color:var(--red)}.landed{background:#dceeff;color:#075d8f}
-.split{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.photo{min-height:330px;border-radius:16px;background:linear-gradient(0deg,rgba(3,32,51,.75),transparent),url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1400&q=80') center/cover;color:#fff;display:flex;align-items:end;padding:28px}.photo h3{font-size:30px;margin:0}.list{list-style:none;padding:0;margin:0}.list li{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line)}.price{font-weight:900;color:var(--navy)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.top{background:var(--deep);color:var(--mut);font-size:13px}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 20px}.wrap{max-width:1220px;margin:auto;padding:0 20px}
+header{background:var(--header);color:var(--ink);border-bottom:1px solid var(--line)}.head{display:flex;align-items:center;gap:28px;padding:18px 20px}.logo{display:flex;gap:12px;align-items:center}.mark{width:48px;height:48px;border:3px solid var(--accent);border-radius:50%;display:grid;place-items:center;font-size:24px;color:var(--accent);background:var(--surface)}.logo b{font-size:22px;letter-spacing:.2px;color:var(--heading)}.logo small{display:block;color:var(--mut);letter-spacing:2px}
+nav{margin-left:auto;display:flex;gap:22px;font-weight:700}nav a{padding:10px 0;border-bottom:3px solid transparent;color:var(--ink)}nav a:hover{border-color:var(--accent);color:var(--accent)}
+.hero{background-color:#241610;background-image:linear-gradient(90deg,rgba(23,16,10,.94),rgba(59,36,18,.62)),url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1800&q=80');background-position:center;background-size:cover;color:var(--ink)}
+.hero .wrap{padding:64px 20px 0}.eyebrow{color:var(--accent);font-weight:800;letter-spacing:2px}.hero h1{font-size:54px;line-height:1.02;margin:12px 0;max-width:720px;color:var(--heading)}.hero p{font-size:19px;color:var(--ink);max-width:650px}
+.status{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}.pill{background:rgba(232,163,61,.16);border:1px solid rgba(232,163,61,.55);padding:10px 14px;border-radius:999px;color:var(--ink)}.pill b{color:var(--green)}
+.panel{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-bottom:0;border-radius:14px 14px 0 0;box-shadow:0 18px 45px rgba(0,0,0,.45);padding:0;overflow:hidden}
+.tabs{display:flex;background:var(--deep)}.tabs button{flex:1;border:0;background:transparent;padding:17px;font-weight:800;color:var(--mut);cursor:pointer}.tabs button:hover{color:var(--accent)}.tabs button.active{background:var(--surface);color:var(--heading);box-shadow:inset 0 4px var(--accent)}
+.form{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding:22px}.field label{display:block;font-size:12px;font-weight:800;color:var(--mut);text-transform:uppercase;margin-bottom:6px}.field input,.field select{width:100%;padding:13px;border:1px solid #5a4430;border-radius:8px;background:#17110d;color:var(--ink)}.field input::placeholder{color:#9a8871}.cta{background:var(--accent);color:#241505;border:0;border-radius:8px;font-weight:900;padding:14px;cursor:pointer;align-self:end}.cta:hover{background:#f2b45c}.msg{grid-column:1/-1;color:var(--green);font-weight:700;min-height:1.2em}.msg.error{color:var(--red)}
+main{padding:42px 0}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}.card .ico{font-size:30px}.card h3{margin:10px 0 6px;color:var(--heading)}.card p{color:var(--mut);line-height:1.5}.card a{color:var(--accent);font-weight:800}.card a:hover{color:#f2b45c;text-decoration:underline}
+section{margin:46px 0}.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px}.sec-head h2{font-size:34px;color:var(--heading);margin:0}.sec-head p{color:var(--mut)}
+.board{background:#1e1712;color:var(--ink);border:1px solid var(--line);border-radius:16px;overflow:hidden}.board-tools{display:flex;gap:10px;padding:16px;background:#2a1f16}.board-tools button{border:1px solid #5a4430;background:transparent;color:var(--ink);padding:10px 16px;border-radius:999px;font-weight:800;cursor:pointer}.board-tools button.active{background:var(--accent);color:#241505;border-color:var(--accent)}.board-tools input{margin-left:auto;padding:10px 14px;border-radius:999px;border:1px solid #5a4430;background:#17110d;color:var(--ink);min-width:240px}.board-tools input::placeholder{color:#9a8871}
+table{width:100%;border-collapse:collapse}th,td{padding:15px 18px;text-align:left;border-top:1px solid #3a2b1e}th{color:var(--mut);font-size:12px;letter-spacing:1px}.flight{font-weight:900;color:var(--heading)}.badge{padding:5px 9px;border-radius:999px;font-size:12px;font-weight:900;white-space:nowrap}.ontime{background:#14351f;color:var(--green)}.boarding{background:#3d2c0d;color:var(--amber)}.delayed{background:#3d1512;color:var(--red)}.landed{background:#33251a;color:#f0c297}
+.split{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.photo{min-height:330px;border-radius:16px;background-color:#2e1d12;background-image:linear-gradient(0deg,rgba(23,16,10,.82),transparent),url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1400&q=80');background-position:center;background-size:cover;color:var(--ink);display:flex;align-items:end;padding:28px}.photo h3{font-size:30px;margin:0;color:var(--heading)}.list{list-style:none;padding:0;margin:0}.list li{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line)}.price{font-weight:900;color:var(--accent)}
 .guide{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.guide .card{min-height:170px}
-footer{background:#032033;color:#c9dde9;padding:42px 0}.foot{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px}footer h4{color:#fff}footer a{display:block;margin:9px 0}.demo{font-size:13px;color:#8fb2c6}
+footer{background:var(--deep);color:var(--mut);padding:42px 0;border-top:1px solid var(--line)}.foot{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px}footer h4{color:var(--heading)}footer a{display:block;margin:9px 0;color:var(--mut)}footer a:hover{color:var(--accent)}.demo{font-size:13px;color:#9a8871}
 @media(max-width:900px){nav{display:none}.hero h1{font-size:38px}.form,.grid,.guide{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.foot{grid-template-columns:1fr 1fr}th:nth-child(4),td:nth-child(4){display:none}}
 @media(max-width:560px){.form,.grid,.guide{grid-template-columns:1fr}.board-tools{flex-wrap:wrap}.board-tools input{margin:0;width:100%}}
 </style></head><body>
-<div class="top"><div class="wrap"><span>Terminal 1 open 24 hours</span><span id="clock"></span><span>EN | عربي</span></div></div>
-<header><div class="wrap head"><a class="logo" href="#"><span class="mark">✈</span><span><b>Mansoura International</b><small>AIRPORT · EGYPT</small></span></a>
+<div class="top"><div class="wrap"><span>Terminal 1 open 24 hours</span><span id="clock"></span><span>Sample data — demonstration only</span></div></div>
+<header><div class="wrap head"><a class="logo" href="#book" aria-label="Mansoura International Airport — back to booking"><span class="mark">✈</span><span><b>Mansoura International</b><small>AIRPORT · EGYPT</small></span></a>
 <nav><a href="#flights">Flights</a><a href="#book">Book</a><a href="#parking">Parking</a><a href="#transport">Transport</a><a href="#guide">Terminal guide</a><a href="#help">Help</a></nav></div></header>
 
 <div class="hero"><div class="wrap">
@@ -36,23 +39,23 @@ footer{background:#032033;color:#c9dde9;padding:42px 0}.foot{display:grid;grid-t
 <div class="panel" id="book"><div class="tabs">
 <button class="active" data-tab="book">Book a flight</button><button data-tab="checkin">Check in</button><button data-tab="manage">Manage booking</button><button data-tab="parking">Parking</button></div>
 <form class="form" id="actionForm">
-<div class="field"><label id="l1">From</label><input id="f1" value="Mansoura (MQQ)"></div>
-<div class="field"><label id="l2">To</label><input id="f2" placeholder="Dubai, London, Cairo…"></div>
-<div class="field"><label id="l3">Departure</label><input id="f3" type="date"></div>
-<div class="field"><label id="l4">Passengers</label><select id="f4"><option>1 adult</option><option>2 adults</option><option>Family</option></select></div>
+<div class="field"><label id="l1" for="f1">From</label><input id="f1" name="field1" autocomplete="off" value="Mansoura (MQQ)"></div>
+<div class="field"><label id="l2" for="f2">To</label><input id="f2" name="field2" autocomplete="off" placeholder="Dubai, London, Cairo…"></div>
+<div class="field"><label id="l3" for="f3">Departure</label><input id="f3" name="field3" type="date"></div>
+<div class="field"><label id="l4" for="f4">Passengers</label><select id="f4" name="field4"><option>1 adult</option><option>2 adults</option><option>Family</option></select></div>
 <button class="cta" id="cta">Search flights</button><div class="msg" id="msg" role="status"></div></form></div>
 </div></div>
 
 <main class="wrap">
 <div class="grid">
 <div class="card"><div class="ico">🛫</div><h3>Flight information</h3><p>Live-style departures, arrivals, gates and baggage belts.</p><a href="#flights">View flights →</a></div>
-<div class="card"><div class="ico">🎫</div><h3>Check-in & baggage</h3><p>Online check-in, bag drop, allowances and prohibited items.</p><a href="#book">Check in →</a></div>
+<div class="card"><div class="ico">🎫</div><h3>Check-in & baggage</h3><p>Online check-in, bag drop, allowances and prohibited items.</p><a href="#book" data-goto-tab="checkin">Check in →</a></div>
 <div class="card"><div class="ico">🅿️</div><h3>Parking</h3><p>Short stay, long stay, valet and electric-vehicle charging.</p><a href="#parking">Reserve parking →</a></div>
 <div class="card"><div class="ico">🚌</div><h3>Getting here</h3><p>Bus, taxi, ride-hailing, car hire and terminal drop-off.</p><a href="#transport">Plan transport →</a></div>
 </div>
 
 <section id="flights"><div class="sec-head"><div><h2>Flights today</h2><p>Search by flight number, airline or destination.</p></div><b id="updated"></b></div>
-<div class="board"><div class="board-tools"><button class="active" data-dir="dep">Departures</button><button data-dir="arr">Arrivals</button><input id="q" placeholder="Search flights…"></div>
+<div class="board"><div class="board-tools"><button class="active" data-dir="dep">Departures</button><button data-dir="arr">Arrivals</button><input id="q" type="search" aria-label="Search flights" placeholder="Search flights…"></div>
 <table><thead><tr><th>Time</th><th>Flight</th><th id="destHead">Destination</th><th>Terminal / Gate</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div></section>
 
 <section class="split" id="parking"><div class="photo"><div><h3>Park closer. Travel calmer.</h3><p>Pre-book and save up to 40% compared with drive-up prices.</p></div></div>
@@ -61,9 +64,9 @@ footer{background:#032033;color:#c9dde9;padding:42px 0}.foot{display:grid;grid-t
 <li><span>Long Stay · free shuttle</span><span class="price">EGP 60/day</span></li>
 <li><span>Premium Valet</span><span class="price">EGP 250/day</span></li>
 <li><span>EV charging bay</span><span class="price">Included</span></li></ul>
-<p><a href="#book">Reserve your space →</a></p></div></section>
+<p><a href="#book" data-goto-tab="parking">Reserve your space →</a></p></div></section>
 
-<section id="transport"><div class="sec-head"><div><h2>Transport & terminal services</h2><p>Everything passengers expect from a world-class airport.</p></div></div>
+<section id="transport"><div class="sec-head"><div><h2>Transport & terminal services</h2><p>Transport, shopping, dining and terminal services in one place.</p></div></div>
 <div class="guide">
 <div class="card"><div class="ico">🚖</div><h3>Taxis & ride-hailing</h3><p>Official taxi rank outside Arrivals, fixed-zone fares and a dedicated pick-up area.</p></div>
 <div class="card"><div class="ico">🛍️</div><h3>Shops & duty free</h3><p>Fragrance, electronics, gifts, local products and click-and-collect before departure.</p></div>
@@ -94,14 +97,16 @@ const flights={
 dep:[["08:10","MS 204","Cairo","T1 · A4","Boarding","boarding"],["09:25","EK 928","Dubai","T1 · B2","On time","ontime"],["10:40","TK 694","Istanbul","T1 · B6","On time","ontime"],["12:15","BA 154","London Heathrow","T1 · B9","Delayed 25m","delayed"],["14:05","SV 318","Riyadh","T1 · A8","On time","ontime"],["16:30","QR 1302","Doha","T1 · B4","On time","ontime"]],
 arr:[["07:55","MS 203","Cairo","Belt 2","Landed","landed"],["09:05","EK 927","Dubai","Belt 4","On time","ontime"],["11:20","TK 693","Istanbul","Belt 3","Delayed 15m","delayed"],["13:45","BA 155","London Heathrow","Belt 5","On time","ontime"],["15:10","SV 317","Riyadh","Belt 1","On time","ontime"],["17:35","QR 1301","Doha","Belt 6","On time","ontime"]]};
 let dir="dep";const rows=document.querySelector("#rows"),q=document.querySelector("#q");
-function render(){const term=q.value.toLowerCase();rows.innerHTML=flights[dir].filter(f=>f.join(" ").toLowerCase().includes(term)).map(f=>`<tr><td>${f[0]}</td><td class="flight">${f[1]}</td><td>${f[2]}</td><td>${f[3]}</td><td><span class="badge ${f[5]}">${f[4]}</span></td></tr>`).join("")||'<tr><td colspan="5">No flights match your search.</td></tr>';
-document.querySelector("#destHead").textContent=dir==="dep"?"Destination":"Origin";}
-document.querySelectorAll("[data-dir]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-dir]").forEach(x=>x.classList.remove("active"));b.classList.add("active");dir=b.dataset.dir;render()});
+function render(){const term=q.value.trim().toLowerCase();const list=flights[dir].filter(f=>f.join(" ").toLowerCase().includes(term));rows.innerHTML=list.map(f=>`<tr><td>${f[0]}</td><td class="flight">${f[1]}</td><td>${f[2]}</td><td>${f[3]}</td><td><span class="badge ${f[5]}">${f[4]}</span></td></tr>`).join("")||'<tr><td colspan="5">No flights match your search.</td></tr>';document.querySelector("#destHead").textContent=dir==="dep"?"Destination":"Origin";}
+document.querySelectorAll("[data-dir]").forEach(b=>{b.setAttribute("aria-pressed",b.classList.contains("active")?"true":"false");b.onclick=()=>{document.querySelectorAll("[data-dir]").forEach(x=>{x.classList.remove("active");x.setAttribute("aria-pressed","false")});b.classList.add("active");b.setAttribute("aria-pressed","true");dir=b.dataset.dir;render()}});
 q.oninput=render;render();
-const modes={book:["From","To","Departure","Passengers","Search flights","Mansoura (MQQ)","Dubai, London, Cairo…"],checkin:["Booking reference","Last name","Departure","Airline","Check in online","ABC123","Farag"],manage:["Booking reference","Last name","Departure","Airline","Retrieve booking","ABC123","Farag"],parking:["Entry date","Exit date","Arrival time","Vehicle","Reserve parking","",""]};
-document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-tab]").forEach(x=>x.classList.remove("active"));b.classList.add("active");const m=modes[b.dataset.tab];
-["l1","l2","l3","l4"].forEach((id,i)=>document.querySelector("#"+id).textContent=m[i]);document.querySelector("#cta").textContent=m[4];
-document.querySelector("#f1").value=m[5];document.querySelector("#f2").value="";document.querySelector("#f2").placeholder=m[6];document.querySelector("#msg").textContent=""});
-document.querySelector("#actionForm").onsubmit=e=>{e.preventDefault();document.querySelector("#msg").textContent="✓ Request received in this demo. A real airport would now show live availability and secure payment."};
+const modes={book:{labels:["From","To","Departure","Passengers"],cta:"Search flights",v1:"Mansoura (MQQ)",p2:"Dubai, London, Cairo…",kind4:"select",options:["1 adult","2 adults","Family"]},checkin:{labels:["Booking reference","Last name","Departure","Airline"],cta:"Check in online",v1:"",p2:"Farag",kind4:"text",p4:"e.g. EgyptAir"},manage:{labels:["Booking reference","Last name","Departure","Airline"],cta:"Retrieve booking",v1:"",p2:"Farag",kind4:"text",p4:"e.g. EgyptAir"},parking:{labels:["Entry date","Exit date","Arrival time","Vehicle"],cta:"Reserve parking",v1:"",p2:"",kind4:"select",options:["Car","Motorcycle","Minibus"]}};
+let mode="book";
+function setField4(m){const old=document.querySelector("#f4");let el;if(m.kind4==="select"){el=document.createElement("select");m.options.forEach(o=>{const opt=document.createElement("option");opt.textContent=o;el.appendChild(opt)})}else{el=document.createElement("input");el.type="text";el.placeholder=m.p4||"";el.autocomplete="off"}el.id="f4";el.name="field4";old.replaceWith(el)}
+function setMode(name){mode=name;const m=modes[name];document.querySelectorAll("[data-tab]").forEach(b=>{const on=b.dataset.tab===name;b.classList.toggle("active",on);b.setAttribute("aria-selected",on?"true":"false")});["l1","l2","l3","l4"].forEach((id,i)=>document.querySelector("#"+id).textContent=m.labels[i]);document.querySelector("#cta").textContent=m.cta;const f1=document.querySelector("#f1"),f2=document.querySelector("#f2"),f3=document.querySelector("#f3");f3.type=name==="parking"?"time":"date";if(name==="parking"){f1.type="date";f2.type="date";f1.value="";f2.value="";f2.placeholder=""}else{f1.type="text";f2.type="text";f1.value=m.v1;f1.placeholder=name==="book"?"":"ABC123";f2.value="";f2.placeholder=m.p2}f3.value="";setField4(m);const msg=document.querySelector("#msg");msg.textContent="";msg.classList.remove("error")}
+document.querySelectorAll("[data-tab]").forEach(b=>{b.setAttribute("role","tab");b.onclick=()=>setMode(b.dataset.tab)});
+document.querySelectorAll("[data-goto-tab]").forEach(a=>a.addEventListener("click",()=>setMode(a.dataset.gotoTab)));
+setMode("book");
+document.querySelector("#actionForm").onsubmit=e=>{e.preventDefault();const m=modes[mode];const vals=["#f1","#f2","#f3","#f4"].map(s=>document.querySelector(s).value.trim());const msg=document.querySelector("#msg");const missing=m.labels.filter((_,i)=>!vals[i]);if(missing.length){msg.textContent="Please complete: "+missing.join(", ")+".";msg.classList.add("error");return}msg.classList.remove("error");msg.textContent="✓ Request received in this demo. A real airport would now show live availability and secure payment."};
 function tick(){const d=new Date();document.querySelector("#clock").textContent=d.toLocaleString("en-GB",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});document.querySelector("#updated").textContent="Updated "+d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})}tick();setInterval(tick,30000);
 </script></body></html>
